@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contacter l’atelier</title><meta name="description" content="Demander un devis gratuit à la menuiserie."><meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Zilla+Slab:wght@600;700&display=swap"><link rel="stylesheet" href="style.css"></head><body>
+<div class="note"><div class="wrap">Site de démonstration. L’entreprise, les chantiers et les prix sont fictifs.</div></div>
+<header><div class="wrap"><a class="logo" href="index.html">Menuiserie Kervadec</a><nav aria-label="Menu principal"><a href="index.html">Accueil</a><a href="realisations.html">Réalisations</a><a href="tarifs.html">Tarifs</a><a href="atelier.html">L’atelier</a><a href="contact.html" aria-current="page">Contact</a></nav></div></header>
+<main>
+<section><div class="wrap two"><div><h1>Parlez-nous de votre projet</h1><p>Réponse sous deux jours ouvrés.</p><p><b>Téléphone</b><br>02 00 00 00 00</p><p><b>Atelier</b><br>12 rue de l’Exemple, 56000 Vannes<br>Du lundi au vendredi, 8 h à 18 h</p></div>
+<form id="f"><label for="nom">Votre nom<input id="nom" name="nom" autocomplete="name" required></label><label for="mail">Votre e-mail<input id="mail" name="mail" type="email" autocomplete="email" required></label><label for="type">Votre projet<select id="type" name="type"><option>Cuisine</option><option>Escalier</option><option>Bibliothèque ou placard</option><option>Autre</option></select></label><label for="msg">Quelques détails<textarea id="msg" name="msg" rows="5" required></textarea></label><button class="btn">Envoyer la demande</button><p id="ok" role="status"></p></form></div></section>
+<script>document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').textContent='Démonstration : le formulaire fonctionne, mais rien n’est envoyé.'})</script></main>
+<footer><div class="wrap"><p><b>Menuiserie Kervadec</b><br>12 rue de l’Exemple, 56000 Vannes</p><p>Du lundi au vendredi, 8 h à 18 h<br>02 00 00 00 00</p><p>Démonstration fabriquée par Plume et Rayon,<br>avec l’aide d’une IA et un contrôle de chaque page.</p></div></footer>
+</body></html>
